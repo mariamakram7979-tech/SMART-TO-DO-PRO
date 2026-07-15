@@ -1,0 +1,26 @@
+[
+    {
+        "user": "mariam@gmail.com",
+        "title": "TOA",
+        "category": "Study",
+        "priority": "High",
+        "due": "7/4/26",
+        "completed": true
+    },
+    {
+        "user": "mariam@gmail.com",
+        "title": "flutter",
+        "category": "Work",
+        "priority": "High",
+        "due": "6/1/26",
+        "completed": true
+    },
+    {
+        "user": "mariam@gmail.com",
+        "title": "project submission",
+        "category": "Study",
+        "priority": "Medium",
+        "due": "6/29/26",
+        "completed": false
+    }
+]
